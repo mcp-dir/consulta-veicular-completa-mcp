@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/consulta-veicular-completa-mcp",
+  "title": "Consulta Veicular Completa",
+  "description": "Full Brazilian vehicle check by plate for AI: owners, lien, theft, court restrictions, fines, recall",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/consulta-veicular-completa-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_consulta-veicular-completa"
+    }
+  ]
+}
